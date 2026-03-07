@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 ## Meeting 1: Project Kick-off & Belbin Assessment
-**Date:** 2026-02-20 
+**Date:** 2026-02-24 
 **Time:** 14:00 - 15:00  
 **Location:** Teams  
 
@@ -17,4 +17,4 @@
 ### Decisions
 * Chenxi Luo will be the Scrum Master for Sprint 1.
 * We will use a Feature Branch workflow for Git.
-* Weekly status meetings set for every Tuesday at 10 AM.
+* Weekly status meetings set for every Tuesday at 2PM.

@@ -6,4 +6,4 @@ This wiki serves as the central documentation hub for our software engineering p
 * **[Meeting Minutes](./Meeting-Minutes)** - Records of all team discussions and attendance.
 * **[Sprint 1 Plan](./Sprint-1-Plan)** - Goals, design, and task allocation for the first sprint.
 * **[Sprint 1 Outcomes](./Sprint-1-Outcomes)** - Final results and retrospective for Sprint 1.
-* **Team Assessment** - Belbin analysis and mitigation strategies.
+* **[Team Assessment](./Team-Assessment)**- Belbin analysis and mitigation strategies.

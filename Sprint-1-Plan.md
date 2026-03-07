@@ -5,6 +5,7 @@ Establish the system's basic architecture and implement the User Registration fe
 
 ## Initial Design
 ### System Architecture
+<img width="979" height="834" alt="cwk1架构图" src="https://github.com/user-attachments/assets/18f9afe2-2394-434c-b94e-ea936201e261" />
 
 ### Database Schema (Draft)
 * **Users Table:** ID, Username, Password (Hashed), Email, MembershipType.

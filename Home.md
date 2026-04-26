@@ -22,9 +22,9 @@ The system supports both **customer users** and **management users**, providing 
 
 ---
 
-### 🚀 Sprint Documentation
+## 🚀 Sprint Documentation
 
-#### 🔵 Sprint 1
+### 🔵 Sprint 1
 * **[Sprint 1 Plan](./Sprint-1-Plan)**  
   Initial goals, system design decisions, backlog selection, and task allocation.
 
@@ -33,12 +33,30 @@ The system supports both **customer users** and **management users**, providing 
 
 ---
 
-#### 🟢 Sprint 2
+### 🟢 Sprint 2
 * **[Sprint 2 Plan](./Sprint-2-Plan)**  
   Updated goals based on Sprint 1 feedback, refined backlog, and task distribution.
 
 * **[Sprint 2 Outcomes](./Sprint-2-Outcomes)**  
   Progress on core system features, improvements, testing results, and sprint retrospective.
+
+---
+
+### 🟣 Sprint 3
+* **[Sprint 3 Plan](./Sprint-3-Plan)**  
+  Final feature expansion including security improvements, discounts, accessibility, and multi-client support.
+
+* **[Sprint 3 Outcomes](./Sprint-3-Outcomes)**  
+  Feature completion, system optimisation, testing improvements, and preparation for final polishing.
+
+---
+
+### 🔴 Sprint 4
+* **[Sprint 4 Plan](./Sprint-4-Plan)**  
+  Final bug fixing, UI polishing, deployment preparation, and final demo planning.
+
+* **[Sprint 4 Outcomes](./Sprint-4-Outcomes)**  
+  Final testing, issue resolution, documentation completion, and final product readiness.
 
 ---
 
@@ -83,31 +101,36 @@ The system supports both **customer users** and **management users**, providing 
 * **[Sprint Backlogs](./Sprint-Backlogs)**  
   Tasks selected and completed during each sprint.
 
-* **[Final Checklist](./Final-Checklist)** *(to be completed in Sprint 3)*  
-  Summary of completed features and outstanding items.
+* **[Final Checklist](./Final-Checklist)**  
+  Summary of completed features and remaining final tasks.
 
 ---
 
 ## 📈 Continuous Improvement
 
 Throughout the project, we follow a simplified Scrum methodology:
-- Sprint Planning
-- Regular Stand-up Meetings
-- Sprint Reviews
-- Retrospectives
 
-Feedback from each sprint is used to improve both the **product quality** and the **team workflow**.
+- Sprint Planning  
+- Regular Stand-up Meetings  
+- Sprint Reviews  
+- Retrospectives  
+
+Feedback from each sprint is used to improve both the product and team workflow.
 
 ---
 
 ## ✅ Current Status
+
 - ✔ Sprint 1: Completed  
-- 🔄 Sprint 2: In Progress  
-- ⏳ Sprint 3: Upcoming  
+- ✔ Sprint 2: Completed  
+- ✔ Sprint 3: Completed  
+- 🔄 Sprint 4: In Progress  
+- ⏳ Final Demonstration: Upcoming  
+- ⏳ Final Submission: Upcoming  
 
 ---
 
 ## 📎 Notes
+
 This wiki is continuously updated to reflect the latest progress of the project.  
 All team members contribute to maintaining accurate and professional documentation.
-

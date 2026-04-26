@@ -78,3 +78,106 @@
 
 ### Next Meeting
 Sprint 2 Status Meeting (TBD)
+
+## Meeting 3: Sprint 3 Planning & Final Feature Expansion
+
+**Date:** 2026-05-02  
+**Time:** 14:00 - 16:00  
+**Location:** Teams  
+
+---
+
+## Attendance
+
+**Present:** Chenxi Luo (SM), Nachuan Sun, Hongbo Deng, Zhi Li, Jinxin Zhang  
+
+**Apologies:** None  
+
+---
+
+## Agenda
+
+1. Review Sprint 2 outcomes and peer feedback  
+2. Identify remaining major backlog items  
+3. Define Sprint 3 goals  
+4. Allocate development tasks  
+5. Discuss final integration challenges  
+
+---
+
+## Discussion Summary
+
+The team reviewed the progress made during Sprint 2 and agreed that most booking and management features were successfully implemented.
+
+However, several important features remained incomplete, particularly in payment convenience, security, accessibility, and scalability.
+
+The team identified that Sprint 3 should focus on completing the remaining high-value features while improving overall user experience.
+
+Special attention was given to system scalability and security because these were considered important for the final product quality.
+
+The team also discussed reducing integration risks by testing features earlier during development.
+
+---
+
+## Decisions
+
+Sprint 3 will focus on completing major remaining features before entering final polishing stages.
+
+Priority features include:
+
+- Store customer card details for faster bookings  
+- Improve account/payment security  
+- Send booking confirmation emails  
+- Extend current bookings  
+- Implement discount system  
+- Improve accessibility design  
+- Support multiple simultaneous users  
+- Finalise feedback prioritisation system  
+
+The team agreed to prioritise core features before optional UI enhancements.
+
+Integration testing will begin earlier than in previous sprints.
+
+---
+
+## Task Allocation
+
+### Backend
+- Payment detail storage  
+- Booking extension logic  
+- Email confirmation functionality  
+- Discount calculation logic  
+
+### Frontend
+- Accessibility improvements  
+- UI optimisation  
+- Improve map functionality  
+
+### Database
+- Update scooter availability system  
+- Store payment and discount information  
+
+### Testing
+- Multi-client testing  
+- Security testing  
+- Integration testing  
+
+### Documentation
+- Update Sprint 3 wiki pages  
+- Maintain meeting documentation  
+
+---
+
+## Action Items
+
+- Create Sprint 3 GitHub issues  
+- Update Sprint 3 milestone  
+- Begin implementation of remaining features  
+- Conduct earlier integration testing  
+- Track all progress through Git commits and pull requests  
+
+---
+
+## Next Meeting
+
+Sprint 3 Review Meeting (TBD)

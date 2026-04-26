@@ -1,7 +1,7 @@
 # Sprint 3 Plan
 
 ## 📅 Sprint Duration
-Sprint 3 runs from [填写日期] to [填写日期].
+Sprint 3 runs from 2026.0414 to [填写日期].
 
 ---
 

@@ -181,3 +181,95 @@ Integration testing will begin earlier than in previous sprints.
 ## Next Meeting
 
 Sprint 3 Review Meeting (TBD)
+
+## Meeting 4: Sprint 4 Planning & Final Submission Preparation
+
+**Date:** 2026-04-29  
+**Time:** 14:00 - 16:00  
+**Location:** Teams  
+
+---
+
+## Attendance
+
+**Present:** Chenxi Luo (SM), Nachuan Sun, Hongbo Deng, Zhi Li, Jinxin Zhang  
+
+**Apologies:** None  
+
+---
+
+## Agenda
+
+1. Review Sprint 3 outcomes and remaining issues  
+2. Define Sprint 4 goals  
+3. Prioritise final bug fixes and system polishing  
+4. Allocate documentation and presentation tasks  
+5. Plan final demonstration and submission preparation  
+
+---
+
+## Discussion Summary
+
+The team reviewed the outcomes of Sprint 3 and confirmed that most major features had been completed, including payment storage, booking extension, email notifications, discount support, accessibility improvements, and multi-client functionality.
+
+Several smaller issues were identified during testing, including UI inconsistencies, data validation problems, and minor integration bugs.
+
+The team agreed that Sprint 4 should focus on improving system stability, completing all project documentation, and preparing thoroughly for the final demonstration.
+
+It was also agreed that all remaining work should be tracked carefully to ensure the project is ready for submission.
+
+---
+
+## Decisions
+
+Sprint 4 will focus on final polishing rather than adding major new features.
+
+Priority tasks include:
+
+- Fixing remaining bugs
+- Improving UI consistency and usability
+- Completing functional, integration, and regression testing
+- Finalising all Wiki pages and supporting documentation
+- Preparing and rehearsing the final demonstration
+
+The team agreed to freeze feature development and prioritise stability and presentation quality.
+
+---
+
+## Task Allocation
+
+### Backend
+- Resolve business logic and validation issues
+- Optimise system stability and performance
+
+### Frontend
+- Polish user interface
+- Improve responsive layout and accessibility
+
+### Testing
+- Conduct regression testing
+- Verify all major use cases
+
+### Documentation
+- Complete Wiki pages
+- Finalise User Manual, Deployment Guide, and Final Checklist
+
+### Presentation
+- Prepare demonstration scenarios
+- Rehearse final team presentation
+
+---
+
+## Action Items
+
+- Create Sprint 4 GitHub issues and update milestones
+- Complete all remaining bug fixes
+- Perform final system testing
+- Finalise all project documentation
+- Rehearse final demonstration and presentation
+
+---
+
+## Next Meeting
+
+Final Demonstration and Project Submission
